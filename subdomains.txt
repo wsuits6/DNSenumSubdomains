@@ -1,0 +1,5 @@
+info
+dns
+admin
+app
+edu
